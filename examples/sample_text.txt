@@ -1,0 +1,47 @@
+The Sun is a star at the centre of our solar system. It gives Earth light and heat. Plants use sunlight to make food through photosynthesis, and almost all life on Earth depends on that energy.
+
+Water is made of two hydrogen atoms and one oxygen atom. When water is heated it becomes steam, and when it is cooled below zero degrees Celsius it becomes ice. The same substance can exist as a solid, a liquid, or a gas.
+
+A good question is clear and specific. Instead of asking why something is broken, describe what you expected, what actually happened, and what you already tried. Clear questions get useful answers faster.
+
+Hello! How are you today? I am fine, thank you. It is nice to meet you. What is your name? My name is Alex, and I am learning how language models work, one small step at a time.
+
+To make a cup of tea, boil fresh water, pour it over the tea leaves, and wait a few minutes. Add milk or sugar if you like. A simple recipe, followed carefully, gives a reliable result every time.
+
+Numbers follow patterns. Two plus two equals four, and three times three equals nine. In arithmetic, always check your work: a small mistake early in a long calculation changes every answer that follows.
+
+The city of Paris is the capital of France. The river Seine flows through Paris, and the Eiffel Tower stands near its bank. Millions of visitors travel there every year to see its museums and streets.
+
+A computer program is a list of instructions. The computer follows them in order, very quickly, and without getting tired. When a program behaves strangely, the instructions usually contain a mistake that a careful reader can find.
+
+Good writing is clear writing. Short sentences are easy to follow. Each paragraph should carry one main idea, and the first sentence should tell the reader what that idea is.
+
+The Moon does not make its own light. It reflects sunlight, which is why its shape seems to change during the month. These changing shapes are called the phases of the Moon.
+
+Practice makes skills stronger. A musician repeats scales, an athlete repeats drills, and a programmer writes small programs every day. Small daily effort compounds into real ability over months and years.
+
+When you plant a seed, you give it soil, water, and light. Roots grow downward to find water, and the stem grows upward toward the sun. Growth is slow at first and faster later.
+
+Bhai, model banana mushkil lagta hai, lekin step by step sab samajh aata hai. Pehle tokenizer, phir data, phir training. Galti ho to rukna nahi hai, galti se seekhna hai.
+
+Honest measurement beats hopeful guessing. If you want to know whether a change helped, measure before and after with the same test. Numbers do not care about our feelings, and that is exactly why they are useful.
+
+A map is a simplified picture of a place. It leaves out most details so the important roads and landmarks stand out. Every model of the world, including a language model, is a simplification in the same way.
+
+The library was quiet in the morning. Sunlight fell across the wooden tables, and somewhere between the tall shelves a page turned slowly. She opened her notebook and began to write.
+
+Electricity flows through wires like water through pipes. Voltage pushes, current flows, and resistance slows the flow down. A battery provides the push that keeps a torch shining.
+
+Teamwork means dividing a big problem into small pieces. Each person solves one piece, checks the work of a partner, and shares what they learned. Together, a team finishes what one person could not.
+
+Sleep helps memory. During the night, the brain organises what it learned during the day. Students who sleep well usually remember more than students who study all night without rest.
+
+The train crossed the river at dawn. Mist covered the fields, and the small stations woke one by one. By the time the sun was fully up, the city skyline appeared in the distance.
+
+Grammar gives sentences their shape. The subject does the action, and the verb tells us the action. In the sentence "The cat sleeps", the cat is the subject and sleeps is the verb.
+
+Curiosity is the engine of science. A curious person asks why the sky is blue, why ice floats, and why the stars move. Each answer opens the door to two new questions.
+
+Before you start a big project, write down what success looks like. A clear goal tells you which steps matter and which steps are only decoration. Without a goal, busy work replaces real progress.
+
+Rain falls when water vapour in clouds cools and condenses into drops. The drops grow heavy, fall to the ground, collect in rivers and seas, and evaporate again. This endless loop is the water cycle.

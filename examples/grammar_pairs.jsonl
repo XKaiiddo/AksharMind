@@ -1,0 +1,18 @@
+{"good": "The cat sits on the mat.", "bad": "The cat sit on the mat.", "phenomenon": "subject-verb agreement"}
+{"good": "She has finished her homework.", "bad": "She have finished her homework.", "phenomenon": "subject-verb agreement"}
+{"good": "The dogs are running in the park.", "bad": "The dogs is running in the park.", "phenomenon": "subject-verb agreement"}
+{"good": "I went to school yesterday.", "bad": "I go to school yesterday.", "phenomenon": "tense"}
+{"good": "He will come tomorrow.", "bad": "He will came tomorrow.", "phenomenon": "tense"}
+{"good": "She gave the book to him.", "bad": "She gave the book to he.", "phenomenon": "pronoun case"}
+{"good": "Between you and me, this is easy.", "bad": "Between you and I, this is easy.", "phenomenon": "pronoun case"}
+{"good": "I saw an elephant at the zoo.", "bad": "I saw a elephant at the zoo.", "phenomenon": "article"}
+{"good": "The water is cold.", "bad": "The waters are cold.", "phenomenon": "countability"}
+{"good": "He does not like coffee.", "bad": "He does not likes coffee.", "phenomenon": "verb form"}
+{"good": "Where are you going?", "bad": "Where you are going?", "phenomenon": "question order"}
+{"good": "The book that I bought is new.", "bad": "The book that I bought it is new.", "phenomenon": "relative clause"}
+{"good": "Neither the teacher nor the students were late.", "bad": "Neither the teacher nor the students was late.", "phenomenon": "agreement proximity"}
+{"good": "I have lived here since 2020.", "bad": "I have lived here since five years.", "phenomenon": "preposition"}
+{"good": "She is taller than me.", "bad": "She is more taller than me.", "phenomenon": "comparative"}
+{"good": "Mujhe kal school jana hai.", "bad": "Mujhe kal school jana hain.", "phenomenon": "hinglish agreement"}
+{"good": "Woh kal aaya tha.", "bad": "Woh kal aayi tha.", "phenomenon": "hinglish gender"}
+{"good": "Main ne khana khaya.", "bad": "Main khana khaya ne.", "phenomenon": "hinglish word order"}

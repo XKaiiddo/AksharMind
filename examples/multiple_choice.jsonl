@@ -1,0 +1,5 @@
+{"prompt": "The capital of France is", "choices": [" Paris", " London", " Berlin", " Madrid"], "answer": 0}
+{"prompt": "Water is made of hydrogen and", "choices": [" carbon", " oxygen", " iron", " gold"], "answer": 1}
+{"prompt": "Two plus two equals", "choices": [" three", " four", " five", " six"], "answer": 1}
+{"prompt": "The sun rises in the", "choices": [" west", " north", " east", " south"], "answer": 2}
+{"prompt": "She ___ to school every day.", "choices": [" go", " goes", " going", " gone"], "answer": 1}

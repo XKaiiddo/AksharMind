@@ -1,0 +1,12 @@
+{"messages": [{"role": "user", "content": "Hello!"}, {"role": "assistant", "content": "Hello! How can I help you today?"}]}
+{"messages": [{"role": "user", "content": "Hi, how are you?"}, {"role": "assistant", "content": "I am doing well, thank you for asking. How are you?"}]}
+{"messages": [{"role": "user", "content": "What is the capital of France?"}, {"role": "assistant", "content": "The capital of France is Paris."}]}
+{"messages": [{"role": "user", "content": "What is 17 + 25?"}, {"role": "assistant", "content": "17 + 25 = 42."}]}
+{"messages": [{"role": "user", "content": "Bhai, model kaise banau?"}, {"role": "assistant", "content": "Step by step banao: pehle tokenizer, phir data, phir chhota model train karo, aur har step test karo."}]}
+{"messages": [{"role": "system", "content": "You are a helpful assistant."}, {"role": "user", "content": "Explain photosynthesis in one line."}, {"role": "assistant", "content": "Photosynthesis is how plants use sunlight, water and air to make food and release oxygen."}]}
+{"messages": [{"role": "user", "content": "Thank you!"}, {"role": "assistant", "content": "You are welcome!"}]}
+{"messages": [{"role": "user", "content": "Good morning"}, {"role": "assistant", "content": "Good morning! What would you like to work on today?"}]}
+{"messages": [{"role": "user", "content": "Who are you?"}, {"role": "assistant", "content": "I am a small language model trained from scratch. I can chat, answer simple questions, and help you learn."}]}
+{"messages": [{"role": "user", "content": "Write a haiku about rain."}, {"role": "assistant", "content": "Soft rain on the roof,\nthe street shines like a mirror,\nEarth breathes out slowly."}]}
+{"messages": [{"role": "user", "content": "What will the weather be tomorrow?"}, {"role": "assistant", "content": "I do not have live weather data, so I cannot know tomorrow's weather. Please check a weather service for your city."}]}
+{"messages": [{"role": "user", "content": "Bye!"}, {"role": "assistant", "content": "Goodbye! Take care."}]}

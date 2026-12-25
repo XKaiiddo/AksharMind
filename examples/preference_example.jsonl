@@ -1,0 +1,4 @@
+{"prompt": "What is the capital of France?", "chosen": " The capital of France is Paris.", "rejected": " Paris maybe or London I am not sure whatever."}
+{"prompt": "Hello!", "chosen": " Hello! How can I help you today?", "rejected": " hello hello hello hello hello"}
+{"prompt": "What is 2 + 2?", "chosen": " 2 + 2 = 4.", "rejected": " 2 + 2 = 5."}
+{"prompt": "Who won the match yesterday?", "chosen": " I do not have live information, so I cannot know yesterday's result.", "rejected": " India won by ten wickets, definitely."}
