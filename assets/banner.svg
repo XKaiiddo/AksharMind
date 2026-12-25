@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="AksharMind - Build Your Own Model From Scratch">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#14213d"/>
+      <stop offset="1" stop-color="#3a0ca3"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9933"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#138808"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect x="0" y="344" width="1280" height="16" fill="url(#accent)"/>
+  <g fill="none" stroke="#4cc9f0" stroke-opacity="0.35">
+    <circle cx="1080" cy="80" r="46"/><circle cx="1160" cy="160" r="30"/>
+    <circle cx="1010" cy="190" r="22"/><circle cx="1130" cy="270" r="52"/>
+    <path d="M1080 80 L1160 160 L1010 190 L1130 270 L1160 160 M1080 80 L1010 190"/>
+  </g>
+  <text x="70" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="800" fill="#ffffff">AksharMind</text>
+  <text x="70" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800" fill="#4cc9f0">Build Your Own Model From Scratch</text>
+  <text x="72" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#dbe7ff">Tokenizer &#8594; Data &#8594; Transformer &#8594; Pretraining &#8594; SFT &#8594; Evaluation</text>
+  <text x="72" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#ffd166">Random weights. Your data. Your tokenizer. Honest numbers. Made in India.</text>
+</svg>

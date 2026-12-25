@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-label="Decoder-only Transformer architecture">
+  <rect width="1100" height="620" fill="#0b1026"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="550" y="48" font-size="30" font-weight="700" fill="#ffffff">Decoder-Only Transformer (one block, repeated N times)</text>
+    <g font-size="21" fill="#0b1026" font-weight="700">
+      <rect x="350" y="80" width="400" height="52" rx="12" fill="#ffd166"/><text x="550" y="114">Token IDs &#8594; Embedding (tied)</text>
+      <rect x="350" y="160" width="400" height="52" rx="12" fill="#a7c957"/><text x="550" y="194">RMSNorm</text>
+      <rect x="300" y="240" width="500" height="62" rx="12" fill="#4cc9f0"/><text x="550" y="267">Grouped-Query Attention</text><text x="550" y="293" font-size="17">RoPE + QK-Norm + causal mask + KV cache</text>
+      <rect x="350" y="330" width="400" height="52" rx="12" fill="#a7c957"/><text x="550" y="364">RMSNorm</text>
+      <rect x="350" y="410" width="400" height="52" rx="12" fill="#f72585"/><text x="550" y="444" fill="#ffffff">SwiGLU Feed-Forward</text>
+      <rect x="350" y="490" width="400" height="52" rx="12" fill="#ffd166"/><text x="550" y="524">Final RMSNorm &#8594; LM Head &#8594; Logits</text>
+    </g>
+    <g stroke="#ffffff" stroke-width="3" fill="none">
+      <path d="M550 132 V160 M550 212 V240 M550 302 V330 M550 382 V410 M550 462 V490"/>
+      <path d="M300 271 H220 V356 H350 M300 436 H220 V516 H350" stroke="#ffd166"/>
+    </g>
+    <text x="180" y="320" font-size="18" fill="#ffd166">residual +</text>
+    <text x="180" y="480" font-size="18" fill="#ffd166">residual +</text>
+    <text x="550" y="585" font-size="19" fill="#dbe7ff">No biases &#183; Pre-norm &#183; Tied embeddings &#183; Dropout 0.0 for pretraining</text>
+  </g>
+</svg>
