@@ -1,0 +1,6 @@
+# Core training stack. Install a CUDA build of torch from pytorch.org if you
+# have an NVIDIA GPU; the default pip wheel may be CPU-only on some platforms.
+numpy>=1.24
+torch>=2.2
+# Recommended: train your own BPE tokenizer.
+tokenizers>=0.15,<1.0

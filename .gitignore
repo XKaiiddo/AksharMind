@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# Data, tokenizers and checkpoints are large and belong outside git.
+data/
+tokenizer/
+checkpoints/
+*.bin
+*.pt
+*.pth
+*.safetensors
+# Secrets never belong in a public repository.
+.env
+.env.*
+!/.env.example
