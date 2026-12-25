@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aksharmind"
+version = "0.1.0"
+description = "Build your own language model from scratch: tokenizer, data, modern Transformer, pretraining, SFT, evaluation."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "XKaiiddo" }]
+keywords = ["llm", "transformer", "from-scratch", "tokenizer", "pretraining", "sft", "pytorch"]
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.2",
+]
+
+[project.optional-dependencies]
+tokenizer = ["tokenizers>=0.15,<1.0"]
+dev = ["pytest>=8.0", "tokenizers>=0.15,<1.0"]
+
+[project.urls]
+Homepage = "https://github.com/XKaiiddo/aksharmind"
+Repository = "https://github.com/XKaiiddo/aksharmind"
+Issues = "https://github.com/XKaiiddo/aksharmind/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
