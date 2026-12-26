@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aksharmind"
-version = "0.1.0"
+version = "0.3.0"
 description = "Build your own language model from scratch: tokenizer, data, modern Transformer, pretraining, SFT, evaluation."
 readme = "README.md"
 license = { text = "MIT" }

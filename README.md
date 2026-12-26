@@ -431,8 +431,34 @@ python scripts/export_model.py --checkpoint checkpoints/sft.pt \
 
 Inspired by [MiniMind](https://github.com/jingyaogong/minimind) and aiming
 for wider coverage plus proof: prediction/embedding/grammar inspectors,
-35 tests, Hinglish path, honest-claims discipline. Honest side-by-side:
+56 tests, Hinglish path, honest-claims discipline. Honest side-by-side:
 [docs/16-minimind-comparison.md](docs/16-minimind-comparison.md).
+
+
+## 🤖 Paper-powered expansion: OpenVLA (v0.3.0)
+
+We studied **OpenVLA** (Kim et al., arXiv:2406.09246) end to end — a 7B
+vision-language-action model that beat the closed 55B RT-2-X by +16.5%
+success — and reimplemented every transferable recipe from scratch:
+
+- **Actions as tokens:** continuous outputs binned into 256 quantile bins
+  (q01–q99), mapped onto the last 256 vocab ids, loss on action tokens
+  only → `action_tokens.py`, demo: `python scripts/action_token_demo.py`
+- **Vision front-end:** dual-encoder channel fusion (SigLIP+DINOv2 style)
+  + 2-layer MLP projector → `vision.py`
+- **Data mixtures:** weighted sampling, no-op/failed-demo cleaning —
+  diversity was worth ~30 success points in their ablation → `data_mixture.py`
+- **Fine-tuning:** full vs frozen vs sandwich vs LoRA r=32 (matched full
+  FT training 1.4% of params) → `finetune_strategies.py`
+- **Quantization:** int4 matched bf16 quality at <½ memory (7.0 vs
+  16.8 GB) → `quantization.py`
+- Plus scaling laws, sampling, IPO/KTO/PPO/GRPO, speculative decoding,
+  ZeRO/FSDP formulas, Muon, sliding-window/ALiBi/MLA, stability tools
+  and honest-eval metrics — each with tests (56 total).
+
+Full extraction with every formula and number:
+[docs/19-openvla-paper.md](docs/19-openvla-paper.md) ·
+[docs/28-formula-cheatsheet.md](docs/28-formula-cheatsheet.md)
 
 
 ## ✅ Do / ❌ Don't
@@ -465,7 +491,7 @@ aksharmind/
 ├── README.md                  # you are here
 ├── assets/                    # banner + architecture diagram (SVG)
 ├── configs/                   # tiny-byte · small-40m · flagship-100m · flagship-moe · large-485m
-├── docs/                      # 01 roadmap → 18 reproducibility, FAQ, glossary
+├── docs/                      # 01 roadmap → 28 formula cheatsheet, FAQ, glossary
 ├── examples/                  # sample_text.txt · sft_example.jsonl
 ├── notebooks/                 # colab-quickstart.ipynb
 ├── scripts/
@@ -498,8 +524,22 @@ aksharmind/
 │   ├── tools.py               # safe tool calling (calculator/date/units)
 │   ├── data_clean.py          # dedupe + quality filters
 │   ├── compute.py             # FLOPs / time / cost planning
+│   ├── action_tokens.py       # OpenVLA quantile action binning + masked loss
+│   ├── vision.py              # patch embed · dual-encoder fusion · projector
+│   ├── data_mixture.py        # mixture weights · no-op/failed-demo filters
+│   ├── finetune_strategies.py # full / frozen / sandwich / last-layer policies
+│   ├── quantization.py        # int8/int4 groupwise + memory formulas
+│   ├── scaling.py             # Chinchilla loss · compute-optimal · MFU
+│   ├── sampling.py            # temperature · top-k/p · min-p · rep. penalty
+│   ├── rl.py                  # IPO · KTO · PPO clip · GRPO advantages
+│   ├── inference.py           # KV-cache math · speculative decoding · batching
+│   ├── distributed.py         # ZeRO/FSDP memory · all-reduce · pipeline bubble
+│   ├── stability.py           # z-loss · softcap · spike detector · WSD schedule
+│   ├── metrics.py             # success ± stderr · pass@k · ECE · bootstrap CI
+│   ├── optimizers.py          # Muon + Muon/AdamW hybrid split
+│   ├── attention_variants.py  # sliding window · ALiBi · MLA KV compression
 │   └── train_utils.py         # LR schedule · AdamW groups · checkpoints
-└── tests/                     # 35 tests: masking, cache, SFT, roundtrips…
+└── tests/                     # 56 tests: masking, cache, SFT, quantization, scaling…
 ```
 
 ## 📚 Documentation A to Z
@@ -522,7 +562,17 @@ aksharmind/
 16. [Inspired by MiniMind: honest comparison](docs/16-minimind-comparison.md)
 17. [Safety and red-teaming](docs/17-safety-and-red-teaming.md)
 18. [Experiments and reproducibility](docs/18-experiments-and-reproducibility.md)
-19. [FAQ](docs/faq.md) · [Glossary](docs/glossary.md)
+19. [Paper notes: OpenVLA — every recipe extracted](docs/19-openvla-paper.md)
+20. [Vision-language models and action tokens](docs/20-vision-language-action.md)
+21. [Scaling laws and compute planning](docs/21-scaling-laws.md)
+22. [Quantization: int8/int4 serving](docs/22-quantization.md)
+23. [Inference and serving](docs/23-inference-serving.md)
+24. [Distributed training: ZeRO/FSDP formulas](docs/24-distributed-training.md)
+25. [Fine-tuning strategies: full, LoRA, sandwich](docs/25-finetuning-strategies.md)
+26. [Preference and RL: DPO, IPO, KTO, PPO, GRPO](docs/26-preference-and-rl.md)
+27. [Data mixtures and curation](docs/27-data-mixtures.md)
+28. [Formula cheatsheet: everything on one page](docs/28-formula-cheatsheet.md)
+29. [FAQ](docs/faq.md) · [Glossary](docs/glossary.md) · [Changelog](CHANGELOG.md)
 
 ## 🤖 What to tell your AI assistant
 
@@ -566,6 +616,10 @@ fast, private, cheap, yours. More in [docs/faq.md](docs/faq.md).
 - Fedus et al., *Switch Transformers / MoE* (2021) — arXiv:2101.03961
 - Peng et al., *YaRN* (2023) — arXiv:2309.00071
 - Holtzman et al., *Nucleus Sampling* (2019) — arXiv:1904.09751
+- Kim et al., *OpenVLA: An Open-Source Vision-Language-Action Model*
+  (2024) — arXiv:2406.09246 · studied end-to-end in docs/19, recipes
+  reimplemented from scratch (action tokens, vision fusion, mixtures,
+  fine-tuning strategies, quantization)
 - jingyaogong, *MiniMind* — inspiration, credited in docs/16
 - Karpathy, *nanoGPT* — the readable-training-code reference
 - Hugging Face `tokenizers`, FineWeb-Edu, SmolLM-Corpus, DCLM dataset cards
