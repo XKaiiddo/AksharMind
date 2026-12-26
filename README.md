@@ -53,7 +53,7 @@ embeddings, KV cache), with the full pipeline around it:
   RoPE scaling, compute planner, data cleaning/dedupe.
 - 🛠️ **Tools + API** — safe calculator/date/units tool calling and a
   stdlib-only OpenAI-compatible server.
-- ✅ **35 automated tests** — causal masking, KV-cache equivalence, SFT
+- ✅ **65 automated tests** — causal masking, KV-cache equivalence, SFT
   masking, tokenizer roundtrips (English/Hindi/Hinglish/code/emoji),
   overfit-one-batch, checkpoint roundtrip, exact parameter formula,
   LoRA merge, DPO loss, MoE routing, tool safety, dedupe.
@@ -454,11 +454,36 @@ success — and reimplemented every transferable recipe from scratch:
   16.8 GB) → `quantization.py`
 - Plus scaling laws, sampling, IPO/KTO/PPO/GRPO, speculative decoding,
   ZeRO/FSDP formulas, Muon, sliding-window/ALiBi/MLA, stability tools
-  and honest-eval metrics — each with tests (56 total).
+  and honest-eval metrics — each with tests (65 total).
 
 Full extraction with every formula and number:
 [docs/19-openvla-paper.md](docs/19-openvla-paper.md) ·
 [docs/28-formula-cheatsheet.md](docs/28-formula-cheatsheet.md)
+
+## 📐 Calculations & predictions: 50M → 10B
+
+**"Itna parameter wala model, kitna dataset lagega?"** — answered with
+formulas, not guesses. Optimal tokens ≈ 20 × parameters (Chinchilla),
+plus FLOPs, GPU-hours, memory, cost, predicted loss/perplexity and
+honest capability prediction for every size. Calculator:
+`python scripts/plan_model.py --ladder`
+
+![AksharMind size ladder 50M to 10B](assets/size-ladder.svg)
+
+![Scaling curves](assets/scaling-curves.svg)
+
+- 100M flagship: 1.97B tokens (~7.9 GB text), 1.17e18 FLOPs, ~3 A100-hours
+  at 35% MFU, predicted loss 3.55 — ⭐⭐⭐ Recommended for free Colab,
+  ✖ Bad as a general chatbot.
+- 7B: 141.6B tokens (~566 GB text), 6.02e21 FLOPs, ~15,302 A100-hours,
+  predicted loss 2.19 — ⭐⭐ Very Good chatbot, ✖ Bad for free Colab/phone.
+
+Every formula written out + worked examples:
+[docs/29-calculations-and-predictions.md](docs/29-calculations-and-predictions.md) ·
+Ratings for every choice (Recommended / Very Good / Good / Bad, with criteria):
+[docs/30-ratings-guide.md](docs/30-ratings-guide.md) ·
+Full attribution for every paper/project/tool used:
+[CREDITS.md](CREDITS.md)
 
 
 ## ✅ Do / ❌ Don't
@@ -489,9 +514,9 @@ Full list: [docs/10-do-and-dont.md](docs/10-do-and-dont.md).
 ```text
 aksharmind/
 ├── README.md                  # you are here
-├── assets/                    # banner + architecture diagram (SVG)
+├── assets/                    # banner, architecture SVG, size-ladder + scaling-curves PNG
 ├── configs/                   # tiny-byte · small-40m · flagship-100m · flagship-moe · large-485m
-├── docs/                      # 01 roadmap → 28 formula cheatsheet, FAQ, glossary
+├── docs/                      # 01 roadmap → 30 ratings guide, FAQ, glossary
 ├── examples/                  # sample_text.txt · sft_example.jsonl
 ├── notebooks/                 # colab-quickstart.ipynb
 ├── scripts/
@@ -506,6 +531,8 @@ aksharmind/
 │   ├── grammar_eval.py        # minimal pairs + multiple choice
 │   ├── clean_data.py          # quality filter + exact/near dedupe
 │   ├── compute_plan.py        # FLOPs / time / cost from measured tok/s
+│   ├── plan_model.py          # 50M→10B calculator: data, memory, prediction
+│   ├── make_size_chart.py     # regenerate assets/size-ladder.svg
 │   ├── train_lora.py          # LoRA fine-tune + merge
 │   ├── train_dpo.py           # DPO preference training
 │   ├── serve_api.py           # OpenAI-compatible API (stdlib only)
@@ -530,6 +557,7 @@ aksharmind/
 │   ├── finetune_strategies.py # full / frozen / sandwich / last-layer policies
 │   ├── quantization.py        # int8/int4 groupwise + memory formulas
 │   ├── scaling.py             # Chinchilla loss · compute-optimal · MFU
+│   ├── planning.py            # size ladder · dataset/GPU/memory/cost calculator
 │   ├── sampling.py            # temperature · top-k/p · min-p · rep. penalty
 │   ├── rl.py                  # IPO · KTO · PPO clip · GRPO advantages
 │   ├── inference.py           # KV-cache math · speculative decoding · batching
@@ -539,7 +567,7 @@ aksharmind/
 │   ├── optimizers.py          # Muon + Muon/AdamW hybrid split
 │   ├── attention_variants.py  # sliding window · ALiBi · MLA KV compression
 │   └── train_utils.py         # LR schedule · AdamW groups · checkpoints
-└── tests/                     # 56 tests: masking, cache, SFT, quantization, scaling…
+└── tests/                     # 65 tests: masking, cache, SFT, quantization, scaling, planning…
 ```
 
 ## 📚 Documentation A to Z
@@ -572,7 +600,9 @@ aksharmind/
 26. [Preference and RL: DPO, IPO, KTO, PPO, GRPO](docs/26-preference-and-rl.md)
 27. [Data mixtures and curation](docs/27-data-mixtures.md)
 28. [Formula cheatsheet: everything on one page](docs/28-formula-cheatsheet.md)
-29. [FAQ](docs/faq.md) · [Glossary](docs/glossary.md) · [Changelog](CHANGELOG.md)
+29. [Calculations & predictions: 50M → 10B](docs/29-calculations-and-predictions.md)
+30. [Ratings guide: Recommended / Very Good / Good / Bad](docs/30-ratings-guide.md)
+31. [FAQ](docs/faq.md) · [Glossary](docs/glossary.md) · [Changelog](CHANGELOG.md) · [Credits & attribution](CREDITS.md)
 
 ## 🤖 What to tell your AI assistant
 

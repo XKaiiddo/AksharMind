@@ -18,6 +18,7 @@ from .data_clean import exact_dedupe, near_dedupe, quality_filter
 from .embeddings import analogy, cosine_similarity, nearest_tokens
 from .lora import LoRALinear, apply_lora, trainable_parameter_count
 from .preference import dpo_loss, sequence_logprob
+from .planning import SIZE_LADDER, dataset_plan, ladder_table, plan
 from .tools import calculator, execute_tool_call, parse_tool_call
 from .config import ModelConfig
 from .data import TokenDataset, prepare_corpus, split_documents
@@ -31,14 +32,18 @@ from .train_utils import (
     set_seed,
 )
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"
 
 __all__ = [
+    "SIZE_LADDER",
     "LoRALinear",
     "SPECIAL_TOKENS",
     "analogy",
     "apply_lora",
     "calculator",
+    "dataset_plan",
+    "ladder_table",
+    "plan",
     "chinchilla_tokens",
     "cosine_similarity",
     "dpo_loss",
